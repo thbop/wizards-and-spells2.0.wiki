@@ -4,7 +4,7 @@ Each wizard type first has to be unlocked, then its altar must be crafted to bec
 
 Current Wizards:
 * [Fire Wizard](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Fire-Wizard)
-* Water Wizard
+* [Water Wizard](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Water-Wizard)
 
 ### Technical:
 Wizards are tracked via tags, usually the type of wizard + 'w'.
