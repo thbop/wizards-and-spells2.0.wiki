@@ -11,3 +11,12 @@ Refer to pictures:
 
 ![Fire Alter Side](https://raw.githubusercontent.com/heroescraft/wizards-and-spells2.0/main/wiki-resources/fire_alter_side0.png)
 ![Fire Alter Top](https://raw.githubusercontent.com/heroescraft/wizards-and-spells2.0/main/wiki-resources/fire_alter_top0.png)
+
+While standing on the magma block an explosion should blast you very high. (To your death.) You are now a Fire Wizard.
+
+### Buffs
+Fire Wizards are completely fire immune, they actually regenerate while in fire/lava.
+### De-buffs
+Fire Wizards get wither effect when walking on snow blocks, snow, blue ice, and packed ice. They also get nauseous underwater.
+### Oddities
+Fire Wizards melt ice they stand on. (Only ice, not blue/packed ice.)
