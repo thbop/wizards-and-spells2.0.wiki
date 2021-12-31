@@ -11,3 +11,7 @@ Use images for reference:
 
 ![Water Alter Side](https://raw.githubusercontent.com/heroescraft/wizards-and-spells2.0/main/wiki-resources/water_alter_side.png)
 ![Water Alter Top](https://raw.githubusercontent.com/heroescraft/wizards-and-spells2.0/main/wiki-resources/water_alter_top.png)
+
+### Buffs
+Water Wizards always have dolphin's grace (meaning they can swim fast), and they receive conduit effect underwater (which gives water breathing and improved vision clarity). Water Wizards also have a sort of "dolphin jump" when they exit water.
+![Dolphin Jump](https://github.com/heroescraft/wizards-and-spells2.0/raw/main/wiki-resources/EE.gif)
