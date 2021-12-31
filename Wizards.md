@@ -1,4 +1,3 @@
-# Wizards
 Magical beings who have special abilities, and can brew/craft powerful spells.
 
 Each wizard type first has to be unlocked, then its altar must be crafted to become that wizard.
