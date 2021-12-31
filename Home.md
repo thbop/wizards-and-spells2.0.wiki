@@ -1,4 +1,4 @@
-# Welcome to the wizards-and-spells2.0 wiki!
+## Welcome to the wizards-and-spells2.0 wiki!
 This is where I will be documenting how this pack works with **full** explanations.
 
 Check out the Planet Minecraft page -> [Wizards and spells2.0](https://www.planetminecraft.com/data-pack/wizards-and-spells2-0-beta-1-0/)
