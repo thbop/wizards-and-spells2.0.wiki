@@ -3,3 +3,5 @@
 * [Wizards](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Wizards):
     * [Fire Wizard](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Fire-Wizard)
     * [Water Wizard](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Water-Wizard)
+* [Spells](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Spells)
+    * Speed
