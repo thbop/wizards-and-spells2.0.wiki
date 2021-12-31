@@ -1,0 +1,1 @@
+Wizards and Spells wiki - Created by [Thbop](https://github.com/heroescraft) - [my website](https://thbop.pythonanywhere.com/default)
