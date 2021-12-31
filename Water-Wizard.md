@@ -5,4 +5,9 @@ The Water Wizard is the master of the sea. The best of swimmers, and ready for u
 The Water Wizard is unlocked by attaining dolphin's grace.
 
 ### Altar
-...
+First place a sea lantern, then place 8 prismarine bricks around it. Then place 4 dark prismarine stairs from the center, to on each side. Finally place 4 prismarine walls, one on each corner.
+
+Use images for reference:
+
+![Water Alter Side](https://raw.githubusercontent.com/heroescraft/wizards-and-spells2.0/main/wiki-resources/water_alter_side.png)
+![Water Alter Top](https://raw.githubusercontent.com/heroescraft/wizards-and-spells2.0/main/wiki-resources/water_alter_top.png)
