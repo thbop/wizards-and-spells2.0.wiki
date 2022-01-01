@@ -5,5 +5,5 @@
     * [Water Wizard](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Water-Wizard)
 * [Spells](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Spells)
     * [Speed Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Speed-Spell)
-    * Fire Laser Spell
+    * [Fire Laser Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Fire-Laser-Spell)
     * Aqua Armor Spell
