@@ -1,3 +1,4 @@
+Added beta 1.1
 ### Description
 The Water Wizard is the master of the sea. The best of swimmers, and ready for underwater exploration.
 
