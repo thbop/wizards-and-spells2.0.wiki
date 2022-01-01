@@ -1,3 +1,4 @@
+Added beta 1.0
 ### Description
 The Speed Spell gives the user speed 10 when the spell is in the offhand.
 
