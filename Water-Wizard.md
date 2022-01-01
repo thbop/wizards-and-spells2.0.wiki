@@ -19,4 +19,4 @@ Water Wizards always have dolphin's grace (meaning they can swim fast), and they
 ![Dolphin Jump](https://github.com/heroescraft/wizards-and-spells2.0/raw/main/wiki-resources/EE.gif)
 
 ### De-buffs
-When touching either fire, lava, or magma blocks Water Wizards evaporate. This sends them up into the stratosphere with blindness, nausea, and poison. If you don't land in water, you'll plummet to your demise!
+When touching either fire, lava, or magma blocks Water Wizards evaporate. This sends them up into the stratosphere with blindness, nausea, and poison. If you don't land in water, you'll plummet to your demise! Cannot wear armor (**_EXCEPT_** -> [Aqua Armor Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Aqua-Armor-Spell)), too hard to swim in.
