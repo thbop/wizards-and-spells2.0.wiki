@@ -1,3 +1,4 @@
+Added beta 1.0
 ### Description
 The Fire Wizard is the ruler of all things fire. Skilled in the arts of focusing fire's power to the task at hand.
 
