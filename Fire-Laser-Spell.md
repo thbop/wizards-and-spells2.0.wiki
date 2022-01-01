@@ -1,3 +1,4 @@
+Added beta 1.1
 ### Description
 The fire laser spell shoots a fiery beam in front of the user's head. The end of this laser transforms grass to crimson nylium and stone to magma blocks. The main laser gives non-Fire-Wizards instant damage. This means it is ineffective towards the undead.
 
