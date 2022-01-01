@@ -4,6 +4,6 @@ Spells are spawn eggs that you **_should not_** use to spawn things. They actual
 ### Spells
 * [Fire Wizard](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Fire-Wizard) Spells
     * [Speed Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Speed-Spell)
-    * Fire Laser Spell
+    * [Fire Laser Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Fire-Laser-Spell)
 * [Water Wizard](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Water-Wizard) Spells
     * Aqua Armor Spell
