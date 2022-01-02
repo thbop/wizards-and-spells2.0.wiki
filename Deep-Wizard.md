@@ -14,3 +14,8 @@ Use images for reference:
 ![Deep Alter Top](https://raw.githubusercontent.com/heroescraft/wizards-and-spells2.0/main/wiki-resources/deep_alter_top.png)
 ![Deep Alter Side](https://raw.githubusercontent.com/heroescraft/wizards-and-spells2.0/main/wiki-resources/deep_alter_side.png)
 
+### Buffs
+The Deep Wizard always has night vision and jump boost. And mostly has saturation and haste 255 (which means you can insta-mine everything with the proper tools). When sneaking the wizard becomes invisible, and gains slow falling (breaks your fall).
+
+### De-buffs
+When activating invisibility or slow falling, the wizard loses the ability to break blocks, starts getting nauseous and begins to starve. The mining fatigue lasts for 10 seconds, and so does the hunger. This means that the loss of hunger is an indicator that you can mine again. 
