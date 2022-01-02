@@ -7,7 +7,7 @@ The Deep Wizard is the lord of caves, and things of the deep. A master of levita
 The Deep Wizard is unlocked when you travel down to y level -63 in the overworld.
 
 ### Alter
-Place 4 diamond blocks around your feet, one on each side. Then place one soul torch on each of the 4 corners. [You no longer have to build it at y level -63, patched beta 1.2b]
+Place 4 diamond blocks around your feet, one on each side. Then place one soul torch on each of the 4 corners. [You no longer have to build it at y level -63, patched beta 1.2b] After this is constructed there will be blinding particles, and 3 creepers will spawn.
 
 Use images for reference:
 
