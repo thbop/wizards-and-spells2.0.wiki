@@ -8,3 +8,4 @@
     * [Fire Laser Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Fire-Laser-Spell)
     * [Aqua Armor Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Aqua-Armor-Spell)
     * [Gilded Armor Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Gilded-Armor-Spell)
+    * [Guardian Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Guardian-Spell)
