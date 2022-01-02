@@ -3,6 +3,7 @@
 * [Wizards](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Wizards):
     * [Fire Wizard](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Fire-Wizard)
     * [Water Wizard](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Water-Wizard)
+    * [Deep Wizard](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Deep-Wizard)
 * [Spells](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Spells)
     * [Speed Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Speed-Spell)
     * [Fire Laser Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Fire-Laser-Spell)
