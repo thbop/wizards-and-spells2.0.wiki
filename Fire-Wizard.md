@@ -18,6 +18,6 @@ While standing on the magma block an explosion should blast you very high. (To y
 ### Buffs
 Fire Wizards are completely fire immune, they actually regenerate while in fire/lava.
 ### De-buffs
-Fire Wizards get wither effect when walking on snow blocks, snow, blue ice, and packed ice. They also get nauseous underwater.
+Fire Wizards get wither effect when walking on snow blocks, snow, blue ice, and packed ice. They also get nauseous underwater. Cannot wear armor besides when using the [Gilded Armor Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Gilded-Armor-Spell).
 ### Oddities
 Fire Wizards melt ice they stand on. (Only ice, not blue/packed ice.)
