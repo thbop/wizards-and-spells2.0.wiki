@@ -10,6 +10,6 @@ Spells are spawn eggs that you **_should not_** use to spawn things. They actual
 * [Water Wizard](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Water-Wizard) Spells
     * [Aqua Armor Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Aqua-Armor-Spell)
     * [Guardian Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Guardian-Spell)
-* [Deep Wizard](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Deep-Wizard)
+* [Deep Wizard](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Deep-Wizard) Spells
     * [Flight Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Flight-Spell)
     * [Pound Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Pound)
