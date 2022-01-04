@@ -17,6 +17,10 @@ Refer to pictures:
 Stand on the diamond block to activate. This will destroy the platform, so be careful.
 
 ### Buffs
-Always has speed 1, and night vision. When sprinting, speed effect amplifier ups to 10 (meaning you go 10x speed).
+Always has speed 1, and night vision. When sprinting, speed effect amplifier ups to 10 (meaning you go 10x speed). If you crouch, it gives you super sprint, this is speed effect amplifier 100 (10x sprinting). Since electricity can travel underwater, Lightning Wizard always has dolphin's grace 255.
 
-[PAGE NOT COMPLETE]
+### De-buffs
+When super sprinting, the player gets poison and hunger. (Good to carry lots of steak!)
+
+### Oddities
+The Lightning Wizard has tons of particles surrounding him. These make the gameplay very beautiful (especially from the 3rd person), but they can sometimes be very heavy (when super sprinting). This can make them annoying.
