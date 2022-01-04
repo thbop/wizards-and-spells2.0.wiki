@@ -12,3 +12,4 @@ Spells are spawn eggs that you **_should not_** use to spawn things. They actual
     * [Guardian Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Guardian-Spell)
 * [Deep Wizard](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Deep-Wizard)
     * [Flight Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Flight-Spell)
+    * [Pound Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Pound)
