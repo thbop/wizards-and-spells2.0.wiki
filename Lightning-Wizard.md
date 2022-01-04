@@ -18,3 +18,5 @@ Stand on the diamond block to activate. This will destroy the platform, so be ca
 
 ### Buffs
 Always has speed 1, and night vision. When sprinting, speed effect amplifier ups to 10 (meaning you go 10x speed).
+
+[PAGE NOT COMPLETE]
