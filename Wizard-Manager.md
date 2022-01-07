@@ -1,4 +1,4 @@
-Added beta 1.4
+Added beta 1.4 (Idea: [l0nax](https://github.com/l0nax), [issue](https://github.com/heroescraft/wizards-and-spells2.0/issues/1))
 ### Description
 A magical book that allows players to change their wizard type based on the **wizards that they have _been_** (NOT UNLOCKED). Yes, you still have to build alters like usual, this just lets you change your wizard type. I added this because you shouldn't be 2 wizards at once, due to them having conflicting buffs/de-buffs.
 
