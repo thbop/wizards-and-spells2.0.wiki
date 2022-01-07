@@ -7,6 +7,7 @@ Spells are spawn eggs that you **_should not_** use to spawn things. They actual
     * [Speed Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Speed-Spell)
     * [Fire Laser Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Fire-Laser-Spell)
     * [Gilded Armor Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Gilded-Armor-Spell)
+    * [Fire Shield Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Fire-Shield-Spell)
 * [Water Wizard](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Water-Wizard)
     * [Aqua Armor Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Aqua-Armor-Spell)
     * [Guardian Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Guardian-Spell)
