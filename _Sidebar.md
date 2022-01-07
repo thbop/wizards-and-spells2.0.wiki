@@ -14,4 +14,5 @@
     * [Flight Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Flight-Spell)
     * [Pound Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Pound)
     * [Lightning Strike Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Lightning-Strike-Spell)
+    * [Fire Shield Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Fire-Shield-Spell)
 * [Wizard Manager](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Wizard-Manager)
