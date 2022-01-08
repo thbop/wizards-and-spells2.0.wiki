@@ -17,4 +17,5 @@
     * [Fire Shield Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Fire-Shield-Spell)
     * [Fire Terrain Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Fire-Terrain-Spell)
     * [Burst Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Burst-Spell)
+    * [VacBeam Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/VacBeam-Spell)
 * [Wizard Manager](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Wizard-Manager)
