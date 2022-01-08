@@ -14,6 +14,7 @@ Spells are spawn eggs that you **_should not_** use to spawn things. They actual
     * [Guardian Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Guardian-Spell)
     * [Burst Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Burst-Spell)
     * [VacBeam Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/VacBeam-Spell)
+    * [Inker Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Inker-Spell)
 * [Deep Wizard](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Deep-Wizard)
     * [Flight Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Flight-Spell)
     * [Pound Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Pound)
