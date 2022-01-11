@@ -20,4 +20,5 @@
     * [VacBeam Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/VacBeam-Spell)
     * [Inker Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Inker-Spell)
     * [Deep Confusion Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Deep-Confusion-Spell)
+    * [Deep Armor Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Deep-Armor-Spell)
 * [Wizard Manager](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Wizard-Manager)
