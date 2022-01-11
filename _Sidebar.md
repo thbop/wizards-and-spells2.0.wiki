@@ -19,4 +19,5 @@
     * [Burst Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Burst-Spell)
     * [VacBeam Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/VacBeam-Spell)
     * [Inker Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Inker-Spell)
+    * [Deep Confusion Spell](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Deep-Confusion-Spell)
 * [Wizard Manager](https://github.com/heroescraft/wizards-and-spells2.0/wiki/Wizard-Manager)
